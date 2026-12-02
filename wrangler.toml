@@ -1,0 +1,20 @@
+name = "hdonlinewpp"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-02"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hdonlinewpp-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "WALLPAPERS"
+bucket_name = "hdonlinewpp-wallpapers"
+
+[vars]
+SITE_URL = "https://REPLACE-WITH-YOUR-PROJECT.pages.dev"
+# Public base URL for the R2 bucket, ideally a custom domain such as https://cdn.yourdomain.com.
+# For initial testing, an R2 public development URL can be used if enabled.
+PUBLIC_ASSETS_BASE_URL = "https://REPLACE-WITH-YOUR-PUBLIC-R2-URL"
+MAX_UPLOAD_MB = "15"

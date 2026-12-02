@@ -1,0 +1,1 @@
+export async function onRequest({env}) { const site=String(env.SITE_URL||"https://example.invalid").replace(/\/$/,""); return new Response(`User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${site}/sitemap.xml\n`,{headers:{"content-type":"text/plain; charset=utf-8"}}); }
